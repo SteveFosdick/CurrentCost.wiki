@@ -1,0 +1,1 @@
+The CC218 Display Unit has a TTL level serial port presented as an RJ45 connector.
